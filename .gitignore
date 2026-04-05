@@ -1,0 +1,4 @@
+/storage/uploads/*
+/storage/cards/*
+!/storage/uploads/.gitkeep
+!/storage/cards/.gitkeep
